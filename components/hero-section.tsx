@@ -13,6 +13,18 @@ export function HeroSection() {
   const { language } = useLanguage()
   const dict = dictionaries[language]
 
+  const whatsappMessages: Record<typeof language, string> = {
+    es: "¡Hola! Me gustó tu trabajo y quisiera contratar tus servicios. ¿Podemos coordinar para hablar al respecto?",
+    en: "Hello! I liked your work and would like to hire your services. Can we talk about it?",
+    pt: "Olá! Gostei do seu trabalho e gostaria de contratar os seus serviços. Podemos conversar a respeito?",
+  }
+
+  const cvUrls: Record<typeof language, string> = {
+    es: "https://drive.google.com/uc?export=download&id=1QG5S2hNAU96LqQyXpHOHD7bmf5SBXGGk",
+    en: "https://drive.google.com/uc?export=download&id=1j5-Hp2YHkUW3g01rCioEQYyUZAA18mB6",
+    pt: "https://drive.google.com/uc?export=download&id=1j5-Hp2YHkUW3g01rCioEQYyUZAA18mB6",
+  }
+
   return (
     <section id="hero" className="min-h-screen flex items-center justify-center pt-16 px-4 sm:px-6 lg:px-8">
       <div className="max-w-6xl mx-auto">
@@ -40,11 +52,7 @@ export function HeroSection() {
             {/* Action Buttons */}
             <div className="flex  gap-4 mb-8">
               <a
-                href={
-                  language === 'en'
-                    ? "https://drive.google.com/uc?export=download&id=1j5-Hp2YHkUW3g01rCioEQYyUZAA18mB6"
-                    : "https://drive.google.com/uc?export=download&id=1QG5S2hNAU96LqQyXpHOHD7bmf5SBXGGk"
-                }
+                href={cvUrls[language]}
                 download
               >
                 <Button variant="outline" size="lg" className="gap-2">
@@ -53,7 +61,7 @@ export function HeroSection() {
                 </Button>
               </a>
               <a
-                href="https://wa.me/5354564407?text=%C2%A1Hola!%20Me%20gust%C3%B3%20tu%20trabajo%20y%20quisiera%20contratar%20tus%20servicios.%20%C2%BFPodemos%20coordinar%20para%20hablar%20al%20respecto%3F"
+                href={`https://wa.me/5354564407?text=${encodeURIComponent(whatsappMessages[language])}`}
                 target="_blank"
                 rel="noopener noreferrer"
               >

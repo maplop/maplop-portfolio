@@ -4,7 +4,7 @@ import type React from "react"
 
 import { createContext, useContext, useEffect, useState } from "react"
 
-type Language = "es" | "en"
+export type Language = "es" | "en" | "pt"
 
 type LanguageProviderProps = {
   children: React.ReactNode
@@ -28,13 +28,16 @@ export function LanguageProvider({ children, defaultLanguage = "es", ...props }:
 
   useEffect(() => {
     const savedLanguage = localStorage.getItem("language") as Language | null
-    if (savedLanguage) {
+    if (savedLanguage && (savedLanguage === "es" || savedLanguage === "en" || savedLanguage === "pt")) {
       setLanguage(savedLanguage)
     } else {
       setLanguage(defaultLanguage)
     }
-
   }, [defaultLanguage])
+
+  useEffect(() => {
+    document.documentElement.lang = language
+  }, [language])
 
   const handleSetLanguage = (language: Language) => {
     setLanguage(language)

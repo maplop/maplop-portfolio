@@ -25,6 +25,28 @@ A lo largo de mi trayectoria he trabajado con tecnologías como HTML, CSS, JavaS
       experience: "Años de experiencia",
       projects: "Proyectos completados",
       clients: "Clientes satisfechos",
+      bioP1:
+        "Comencé mi carrera en el área de sistemas, donde adquirí experiencia en redes, seguridad informática e infraestructura tecnológica, lo que me permitió desarrollar una base sólida en entornos críticos y en la resolución de problemas técnicos.",
+      bioP2:
+        "Con el tiempo descubrí mi pasión por el desarrollo web, especialmente en el frontend. En este campo he trabajado con tecnologías como HTML, CSS, JavaScript, TypeScript y frameworks modernos como React, Next.js y Astro. Mi enfoque está en crear interfaces claras, funcionales y centradas en la experiencia del usuario, mientras busco nuevas oportunidades para seguir creciendo y aportar soluciones innovadoras y de calidad.",
+      academicTitle: "Formación Académica",
+      degree: "Ingeniería Informática",
+      institution: 'Universidad Central "Marta Abreu" de Las Villas',
+      valuesTitle: "Mis Valores como Desarrollador",
+      values: {
+        detail: {
+          title: "Atención al Detalle",
+          description: "Cuido los detalles para mejorar la experiencia del usuario",
+        },
+        learning: {
+          title: "Pasión por Aprender",
+          description: "Siempre explorando nuevas tecnologías",
+        },
+        results: {
+          title: "Orientado a Resultados",
+          description: "Enfocado en soluciones efectivas",
+        },
+      },
     },
     experience: {
       title: "Experiencia Laboral",
@@ -33,13 +55,15 @@ A lo largo de mi trayectoria he trabajado con tecnologías como HTML, CSS, JavaS
           role: "Frontend Developer",
           company: "Dynamicore",
           period: "2026 - Actualidad",
-          description: "• Desarrollo de soluciones tecnológicas para el sector financiero, incluyendo flujos de onboarding y solicitud de crédito.\n• Creación de interfaces orientadas a simplificar procesos financieros complejos y mejorar la experiencia de usuario.\n• Colaboración en la modernización tecnológica del producto base y migración hacia tecnologías actuales.\n• Mantenimiento y evolución continua de la plataforma: resolución de incidencias, implementación de mejoras y ajustes funcionales.",
+          description:
+            "• Desarrollo de soluciones tecnológicas para el sector financiero, incluyendo flujos de onboarding y solicitud de crédito.\n• Creación de interfaces orientadas a simplificar procesos financieros complejos y mejorar la experiencia de usuario.\n• Colaboración en la modernización tecnológica del producto base y migración hacia tecnologías actuales.\n• Mantenimiento y evolución continua de la plataforma: resolución de incidencias, implementación de mejoras y ajustes funcionales.",
         },
         {
           role: "Desarrollador Frontend Freelance",
           company: "Freelancer",
           period: "2022 - 2026",
-          description: "• Desarrollo de aplicaciones web y de escritorio para sectores como Web3, fintech y gestión empresarial.\n• Implementación de interfaces responsivas, integración de APIs, autenticación y gestión de estado con React, Next.js, TypeScript y Electron.\n• Funcionalidades en tiempo real y soluciones orientadas al rendimiento y la experiencia de usuario.\n• Colaboración remota con equipos y clientes, desde la planificación hasta la entrega del producto.",
+          description:
+            "• Desarrollo de aplicaciones web y de escritorio para sectores como Web3, fintech y gestión empresarial.\n• Implementación de interfaces responsivas, integración de APIs, autenticación y gestión de estado con React, Next.js, TypeScript y Electron.\n• Funcionalidades en tiempo real y soluciones orientadas al rendimiento y la experiencia de usuario.\n• Colaboración remota con equipos y clientes, desde la planificación hasta la entrega del producto.",
         },
       ],
     },
@@ -53,6 +77,11 @@ A lo largo de mi trayectoria he trabajado con tecnologías como HTML, CSS, JavaS
       description: "Una selección de mis trabajos más recientes y destacados.",
       viewProject: "Ver Proyecto",
       viewCode: "Ver Código",
+      categories: {
+        real: "Trabajo Real",
+        practice: "Práctica",
+        exam: "Prueba Técnica",
+      },
       project1: {
         title: "Plataforma de E-commerce",
         description:
@@ -80,6 +109,9 @@ A lo largo de mi trayectoria he trabajado con tecnologías como HTML, CSS, JavaS
       namePlaceholder: "Tu nombre",
       emailPlaceholder: "tu@email.com",
       messagePlaceholder: "Cuéntame sobre tu proyecto...",
+      emailLabel: "Correo",
+      phoneLabel: "Teléfono",
+      locationLabel: "Ubicación",
     },
     footer: {
       rights: "Todos los derechos reservados.",
@@ -88,13 +120,13 @@ A lo largo de mi trayectoria he trabajado con tecnologías como HTML, CSS, JavaS
     },
   },
   en: {
-      nav: {
-        about: "About Me",
-        experience: "Experience",
-        skills: "Skills",
-        projects: "Projects",
-        contact: "Contact",
-      },
+    nav: {
+      about: "About Me",
+      experience: "Experience",
+      skills: "Skills",
+      projects: "Projects",
+      contact: "Contact",
+    },
     hero: {
       greeting: "Hi, I'm",
       title: "Frontend Developer",
@@ -113,6 +145,28 @@ Throughout my journey, I have worked with technologies such as HTML, CSS, JavaSc
       experience: "Years of Experience",
       projects: "Completed Projects",
       clients: "Satisfied Clients",
+      bioP1:
+        "I began my career in the systems field, gaining experience in networking, cybersecurity, and technological infrastructure, which allowed me to build a solid foundation in managing critical environments and solving technical challenges.",
+      bioP2:
+        "Over time, I discovered my passion for web development, particularly in frontend. I have worked with technologies like HTML, CSS, JavaScript, TypeScript, and modern frameworks such as React, Next.js, and Astro. My focus is on building clear, functional, and user-centered interfaces while seeking new opportunities to continue growing and contributing innovative, high-quality solutions.",
+      academicTitle: "Academic Background",
+      degree: "Computer Engineering",
+      institution: 'Central University "Marta Abreu" of Las Villas',
+      valuesTitle: "My Values as Developer",
+      values: {
+        detail: {
+          title: "Attention to Detail",
+          description: "I pay attention to details to enhance the user experience",
+        },
+        learning: {
+          title: "Passion for Learning",
+          description: "Always exploring new technologies",
+        },
+        results: {
+          title: "Results Oriented",
+          description: "Focused on effective solutions",
+        },
+      },
     },
     experience: {
       title: "Work Experience",
@@ -121,13 +175,15 @@ Throughout my journey, I have worked with technologies such as HTML, CSS, JavaSc
           role: "Frontend Developer",
           company: "Dynamicore",
           period: "2026 - Present",
-          description: "• Development of technological solutions for the financial sector, including onboarding and credit application flows.\n• Creation of interfaces designed to simplify complex financial processes and improve user experience.\n• Collaboration on the technological modernization of the core product and migration to modern technologies.\n• Continuous platform maintenance and evolution: issue resolution, feature improvements, and functional adjustments.",
+          description:
+            "• Development of technological solutions for the financial sector, including onboarding and credit application flows.\n• Creation of interfaces designed to simplify complex financial processes and improve user experience.\n• Collaboration on the technological modernization of the core product and migration to modern technologies.\n• Continuous platform maintenance and evolution: issue resolution, feature improvements, and functional adjustments.",
         },
         {
           role: "Freelance Frontend Developer",
           company: "Freelancer",
           period: "2022 - 2026",
-          description: "• Developed web and desktop applications for sectors including Web3, fintech, and business management.\n• Implemented responsive interfaces, API integration, authentication, and state management with React, Next.js, TypeScript, and Electron.\n• Built real-time features and performance-oriented solutions focused on user experience.\n• Collaborated remotely with teams and clients, from planning through to product delivery.",
+          description:
+            "• Developed web and desktop applications for sectors including Web3, fintech, and business management.\n• Implemented responsive interfaces, API integration, authentication, and state management with React, Next.js, TypeScript, and Electron.\n• Built real-time features and performance-oriented solutions focused on user experience.\n• Collaborated remotely with teams and clients, from planning through to product delivery.",
         },
       ],
     },
@@ -141,6 +197,11 @@ Throughout my journey, I have worked with technologies such as HTML, CSS, JavaSc
       description: "A selection of my most recent and highlighted work.",
       viewProject: "View Project",
       viewCode: "View Code",
+      categories: {
+        real: "Real Work",
+        practice: "Practice",
+        exam: "Technical Test",
+      },
       project1: {
         title: "E-commerce Platform",
         description:
@@ -167,11 +228,134 @@ Throughout my journey, I have worked with technologies such as HTML, CSS, JavaSc
       namePlaceholder: "Your name",
       emailPlaceholder: "your@email.com",
       messagePlaceholder: "Tell me about your project...",
+      emailLabel: "Email",
+      phoneLabel: "Phone",
+      locationLabel: "Location",
     },
     footer: {
       rights: "All rights reserved.",
       madeWith: "Made with",
       and: "and",
+    },
+  },
+  pt: {
+    nav: {
+      about: "Sobre mim",
+      experience: "Experiência",
+      skills: "Habilidades",
+      projects: "Projetos",
+      contact: "Contato",
+    },
+    hero: {
+      greeting: "Olá, eu sou",
+      title: "Desenvolvedor Frontend",
+      description:
+        "Especializado na criação de experiências web modernas e responsivas com React, Tailwind CSS e TypeScript. Apaixonado por código limpo e design intuitivo.",
+      downloadCV: "Baixar CV",
+      contactMe: "Fale Comigo",
+    },
+    about: {
+      title: "Sobre mim",
+      description: `Iniciei minha carreira profissional na área de sistemas, onde adquiri experiência em redes, segurança da informação e infraestrutura tecnológica. Essa etapa me permitiu construir uma base sólida no gerenciamento de ambientes críticos e na resolução de desafios técnicos.
+
+Com o tempo, descobri minha verdadeira paixão no desenvolvimento web, especialmente no frontend. Nesta área, encontrei o equilíbrio perfeito entre a precisão técnica e a criatividade, transformando designs em interfaces claras, funcionais e centradas no usuário.
+
+Ao longo da minha trajetória, trabalhei com tecnologias como HTML, CSS, JavaScript e TypeScript, além de frameworks e bibliotecas modernas como React, Next.js e Astro. Atualmente busco oportunidades que me permitam continuar crescendo como profissional e agregar soluções inovadoras e de alta qualidade.`,
+      experience: "Anos de experiência",
+      projects: "Projetos concluídos",
+      clients: "Clientes satisfeitos",
+      bioP1:
+        "Comecei minha carreira na área de sistemas, onde adquiri experiência em redes, segurança da informação e infraestrutura tecnológica, o que me permitiu construir uma base sólida em ambientes críticos e na resolução de problemas técnicos.",
+      bioP2:
+        "Com o tempo, descobri minha paixão pelo desenvolvimento web, especialmente no frontend. Neste campo, trabalhei com tecnologias como HTML, CSS, JavaScript, TypeScript e frameworks modernos como React, Next.js e Astro. Meu foco está em criar interfaces claras, funcionais e centradas na experiência do usuário, enquanto busco novas oportunidades para continuar crescendo e agregar soluções inovadoras e de alta qualidade.",
+      academicTitle: "Formação Acadêmica",
+      degree: "Engenharia de Computação",
+      institution: 'Universidade Central "Marta Abreu" de Las Villas',
+      valuesTitle: "Meus Valores como Desenvolvedor",
+      values: {
+        detail: {
+          title: "Atenção aos Detalhes",
+          description: "Cuido dos detalhes para aprimorar a experiência do usuário",
+        },
+        learning: {
+          title: "Paixão por Aprender",
+          description: "Sempre explorando novas tecnologias",
+        },
+        results: {
+          title: "Orientado a Resultados",
+          description: "Focado em soluções eficazes",
+        },
+      },
+    },
+    experience: {
+      title: "Experiência Profissional",
+      jobs: [
+        {
+          role: "Frontend Developer",
+          company: "Dynamicore",
+          period: "2026 - Presente",
+          description:
+            "• Desenvolvimento de soluções tecnológicas para o setor financeiro, incluindo fluxos de onboarding e solicitação de crédito.\n• Criação de interfaces voltadas para simplificar processos financeiros complexos e aprimorar a experiência do usuário.\n• Colaboração na modernização tecnológica do produto base e migração para tecnologias modernas.\n• Manutenção e evolução contínua da plataforma: resolução de incidentes, implementação de melhorias e ajustes funcionais.",
+        },
+        {
+          role: "Desenvolvedor Frontend Freelancer",
+          company: "Freelancer",
+          period: "2022 - 2026",
+          description:
+            "• Desenvolvimento de aplicações web e desktop para setores como Web3, fintech e gestão empresarial.\n• Implementação de interfaces responsivas, integração de APIs, autenticação e gerenciamento de estado com React, Next.js, TypeScript e Electron.\n• Funcionalidades em tempo real e soluções orientadas a desempenho e experiência do usuário.\n• Colaboração remota com equipes e clientes, do planejamento à entrega do produto.",
+        },
+      ],
+    },
+    skills: {
+      title: "Habilidades Técnicas",
+      description:
+        "Tecnologias e ferramentas que domino para criar experiências web excepcionais.",
+    },
+    projects: {
+      title: "Projetos em Destaque",
+      description: "Uma seleção dos meus trabalhos mais recentes e destacados.",
+      viewProject: "Ver Projeto",
+      viewCode: "Ver Código",
+      categories: {
+        real: "Trabalho Real",
+        practice: "Prática",
+        exam: "Teste Técnico",
+      },
+      project1: {
+        title: "Plataforma de E-commerce",
+        description:
+          "Plataforma completa de comércio eletrônico com carrinho de compras, pagamentos e painel administrativo.",
+      },
+      project2: {
+        title: "App de Gestão de Tarefas",
+        description:
+          "Aplicação de gestão de tarefas com drag & drop, colaboração em tempo real e notificações.",
+      },
+      project3: {
+        title: "Site de Portfólio",
+        description:
+          "Site de portfólio responsivo com modo escuro, animações e otimização para SEO.",
+      },
+    },
+    contact: {
+      title: "Vamos Trabalhar Juntos",
+      description:
+        "Estou disponível para novos projetos e oportunidades. Vamos conversar!",
+      name: "Nome",
+      email: "E-mail",
+      message: "Mensagem",
+      send: "Enviar Mensagem",
+      namePlaceholder: "Seu nome",
+      emailPlaceholder: "seu@email.com",
+      messagePlaceholder: "Conte-me sobre o seu projeto...",
+      emailLabel: "E-mail",
+      phoneLabel: "Telefone",
+      locationLabel: "Localização",
+    },
+    footer: {
+      rights: "Todos os direitos reservados.",
+      madeWith: "Feito com",
+      and: "e",
     },
   },
 };

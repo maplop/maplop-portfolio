@@ -1,10 +1,16 @@
 "use client"
 
 import { useState } from "react"
-import { Moon, Sun, Menu, X, Globe } from "lucide-react"
+import { Moon, Sun, Menu, X, Globe, Check } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu"
 import { useTheme } from "@/contexts/theme-context"
-import { useLanguage } from "@/contexts/language-context"
+import { useLanguage, type Language } from "@/contexts/language-context"
 import { dictionaries } from "@/lib/dictionaries"
 
 export function Header() {
@@ -17,9 +23,11 @@ export function Header() {
     setTheme(theme === "light" ? "dark" : "light")
   }
 
-  const toggleLanguage = () => {
-    setLanguage(language === "es" ? "en" : "es")
-  }
+  const languages: { code: Language; label: string; full: string }[] = [
+    { code: "es", label: "ES", full: "Español" },
+    { code: "en", label: "EN", full: "English" },
+    { code: "pt", label: "PT", full: "Português" },
+  ]
 
   const navItems = [
     { href: "#about", label: dict.nav.about },
@@ -56,10 +64,29 @@ export function Header() {
 
           {/* Theme and Language toggles */}
           <div className="hidden md:flex items-center space-x-2">
-            <Button variant="ghost" onClick={toggleLanguage} className="h-9 px-2 gap-1">
-              <Globe className="h-4 w-4" />
-              <span className="text-xs font-semibold">{language.toUpperCase()}</span>
-            </Button>
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button variant="ghost" className="h-9 px-2 gap-1">
+                  <Globe className="h-4 w-4" />
+                  <span className="text-xs font-semibold">{language.toUpperCase()}</span>
+                </Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end">
+                {languages.map((lang) => (
+                  <DropdownMenuItem
+                    key={lang.code}
+                    onClick={() => setLanguage(lang.code)}
+                    className="cursor-pointer flex items-center justify-between gap-4"
+                  >
+                    <span className={language === lang.code ? "font-bold text-orange-500" : ""}>
+                      {lang.full}
+                    </span>
+                    {language === lang.code && <Check className="w-3.5 h-3.5 text-orange-500" />}
+                  </DropdownMenuItem>
+                ))}
+              </DropdownMenuContent>
+            </DropdownMenu>
+
             <Button variant="ghost" size="icon" onClick={toggleTheme} className="w-9 h-9">
               {theme === "light" ? <Moon className="h-4 w-4" /> : <Sun className="h-4 w-4" />}
               <span className="sr-only">Toggle theme</span>
@@ -68,10 +95,29 @@ export function Header() {
 
           {/* Mobile menu button */}
           <div className="md:hidden flex items-center space-x-2">
-            <Button variant="ghost" onClick={toggleLanguage} className="h-9 px-2 gap-1">
-              <Globe className="h-4 w-4" />
-              <span className="text-xs font-semibold">{language.toUpperCase()}</span>
-            </Button>
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button variant="ghost" className="h-9 px-2 gap-1">
+                  <Globe className="h-4 w-4" />
+                  <span className="text-xs font-semibold">{language.toUpperCase()}</span>
+                </Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end">
+                {languages.map((lang) => (
+                  <DropdownMenuItem
+                    key={lang.code}
+                    onClick={() => setLanguage(lang.code)}
+                    className="cursor-pointer flex items-center justify-between gap-4"
+                  >
+                    <span className={language === lang.code ? "font-bold text-orange-500" : ""}>
+                      {lang.full}
+                    </span>
+                    {language === lang.code && <Check className="w-3.5 h-3.5 text-orange-500" />}
+                  </DropdownMenuItem>
+                ))}
+              </DropdownMenuContent>
+            </DropdownMenu>
+
             <Button variant="ghost" size="icon" onClick={toggleTheme} className="w-9 h-9">
               {theme === "light" ? <Moon className="h-4 w-4" /> : <Sun className="h-4 w-4" />}
             </Button>

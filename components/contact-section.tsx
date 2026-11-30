@@ -16,19 +16,19 @@ export function ContactSection() {
   const contactInfo = [
     {
       icon: Mail,
-      label: language === "es" ? "Correo" : "Email",
+      label: dict.contact.emailLabel,
       value: "manuelalejandro9604@gmail.com",
       href: "mailto:manuelalejandro9604@gmail.com",
     },
     {
       icon: Phone,
-      label: language === "es" ? "Teléfono" : "Phone",
+      label: dict.contact.phoneLabel,
       value: "+53 54564407",
       href: "tel:+5354564407",
     },
     {
       icon: MapPin,
-      label: language === "es" ? "Ubicación" : "Location",
+      label: dict.contact.locationLabel,
       value: "Santa Clara, Cuba",
       href: "#",
     },
