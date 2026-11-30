@@ -23,13 +23,13 @@ export function ContactSection() {
     {
       icon: Phone,
       label: dict.contact.phoneLabel,
-      value: "+53 54564407",
-      href: "tel:+5354564407",
+      value: "+55 9598418862",
+      href: "tel:+559598418862",
     },
     {
       icon: MapPin,
       label: dict.contact.locationLabel,
-      value: "Santa Clara, Cuba",
+      value: dict.contact.locationValue,
       href: "#",
     },
   ]

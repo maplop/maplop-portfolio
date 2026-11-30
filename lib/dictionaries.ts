@@ -10,8 +10,12 @@ export const dictionaries = {
     hero: {
       greeting: "Hola, soy",
       title: "Desarrollador Frontend",
-      description:
-        "Especializado en crear experiencias web modernas y responsivas con React, Tailwind CSS y TypeScript. Apasionado por el código limpio y el diseño intuitivo.",
+      description: {
+        before: "Con más de ",
+        highlight: "4 años de experiencia",
+        after:
+          " en equipos remotos y distribuidos, me especializo en crear experiencias web modernas y responsivas con React, Next.js, Tailwind CSS y TypeScript. Apasionado por el código limpio y el diseño intuitivo.",
+      },
       downloadCV: "Descargar CV",
       contactMe: "Contáctame",
     },
@@ -54,9 +58,9 @@ A lo largo de mi trayectoria he trabajado con tecnologías como HTML, CSS, JavaS
         {
           role: "Frontend Developer",
           company: "Dynamicore",
-          period: "2026 - Actualidad",
+          period: "Febrero 2026 – Octubre 2026",
           description:
-            "• Desarrollo de soluciones tecnológicas para el sector financiero, incluyendo flujos de onboarding y solicitud de crédito.\n• Creación de interfaces orientadas a simplificar procesos financieros complejos y mejorar la experiencia de usuario.\n• Colaboración en la modernización tecnológica del producto base y migración hacia tecnologías actuales.\n• Mantenimiento y evolución continua de la plataforma: resolución de incidencias, implementación de mejoras y ajustes funcionales.",
+            "• Desarrollo de flujos de onboarding y solicitud de crédito para clientes del sector financiero: Fortrade, Wecome y Lobo Kapital.\n• Participación en la migración del core principal de la empresa hacia versiones más actualizadas del stack y la arquitectura frontend (proyecto en curso durante mi permanencia).\n• Colaboración directa con la diseñadora en mejoras de UX/UI para la nueva versión del core, implementando mejoras de experiencia de usuario en varios módulos.\n• Corrección de errores y atención de incidencias en el core de la plataforma.\n• Integración y consumo de servicios de AWS (S3, CloudFront, Lambda, Amplify) desde las aplicaciones frontend.\n• Trabajo en un equipo remoto, con revisiones de código y evolución continua del producto.",
         },
         {
           role: "Desarrollador Frontend Freelance",
@@ -112,6 +116,7 @@ A lo largo de mi trayectoria he trabajado con tecnologías como HTML, CSS, JavaS
       emailLabel: "Correo",
       phoneLabel: "Teléfono",
       locationLabel: "Ubicación",
+      locationValue: "Guarulhos, São Paulo, Brasil (UTC-3)",
     },
     footer: {
       rights: "Todos los derechos reservados.",
@@ -130,8 +135,12 @@ A lo largo de mi trayectoria he trabajado con tecnologías como HTML, CSS, JavaS
     hero: {
       greeting: "Hi, I'm",
       title: "Frontend Developer",
-      description:
-        "Specialized in building modern and responsive web experiences with React, Tailwind CSS, and TypeScript. Passionate about clean code and intuitive design.",
+      description: {
+        before: "With over ",
+        highlight: "4 years of experience",
+        after:
+          " in remote and distributed teams, I specialize in building modern and responsive web experiences with React, Next.js, Tailwind CSS, and TypeScript. Passionate about clean code and intuitive design.",
+      },
       downloadCV: "Download CV",
       contactMe: "Contact Me",
     },
@@ -174,9 +183,9 @@ Throughout my journey, I have worked with technologies such as HTML, CSS, JavaSc
         {
           role: "Frontend Developer",
           company: "Dynamicore",
-          period: "2026 - Present",
+          period: "February 2026 – October 2026",
           description:
-            "• Development of technological solutions for the financial sector, including onboarding and credit application flows.\n• Creation of interfaces designed to simplify complex financial processes and improve user experience.\n• Collaboration on the technological modernization of the core product and migration to modern technologies.\n• Continuous platform maintenance and evolution: issue resolution, feature improvements, and functional adjustments.",
+            "• Development of onboarding and credit application flows for financial sector clients: Fortrade, Wecome, and Lobo Kapital.\n• Participation in the migration of the company's main core to more modern versions of the frontend stack and architecture (project in progress during my tenure).\n• Direct collaboration with the designer on UX/UI improvements for the new core version, implementing user experience enhancements across multiple modules.\n• Bug fixing and issue resolution in the core platform.\n• Integration and consumption of AWS services (S3, CloudFront, Lambda, Amplify) from frontend applications.\n• Work in a remote team, with code reviews and continuous product evolution.",
         },
         {
           role: "Freelance Frontend Developer",
@@ -231,6 +240,7 @@ Throughout my journey, I have worked with technologies such as HTML, CSS, JavaSc
       emailLabel: "Email",
       phoneLabel: "Phone",
       locationLabel: "Location",
+      locationValue: "Guarulhos, São Paulo, Brazil (UTC-3)",
     },
     footer: {
       rights: "All rights reserved.",
@@ -249,8 +259,12 @@ Throughout my journey, I have worked with technologies such as HTML, CSS, JavaSc
     hero: {
       greeting: "Olá, eu sou",
       title: "Desenvolvedor Frontend",
-      description:
-        "Especializado na criação de experiências web modernas e responsivas com React, Tailwind CSS e TypeScript. Apaixonado por código limpo e design intuitivo.",
+      description: {
+        before: "Com mais de ",
+        highlight: "4 anos de experiência",
+        after:
+          " em equipes remotas e distribuídas, me especializo em criar experiências web modernas e responsivas com React, Next.js, Tailwind CSS e TypeScript. Apaixonado por código limpo e design intuitivo.",
+      },
       downloadCV: "Baixar CV",
       contactMe: "Fale Comigo",
     },
@@ -293,9 +307,9 @@ Ao longo da minha trajetória, trabalhei com tecnologias como HTML, CSS, JavaScr
         {
           role: "Frontend Developer",
           company: "Dynamicore",
-          period: "2026 - Presente",
+          period: "Fevereiro 2026 – Outubro 2026",
           description:
-            "• Desenvolvimento de soluções tecnológicas para o setor financeiro, incluindo fluxos de onboarding e solicitação de crédito.\n• Criação de interfaces voltadas para simplificar processos financeiros complexos e aprimorar a experiência do usuário.\n• Colaboração na modernização tecnológica do produto base e migração para tecnologias modernas.\n• Manutenção e evolução contínua da plataforma: resolução de incidentes, implementação de melhorias e ajustes funcionais.",
+            "• Desenvolvimento de fluxos de onboarding e solicitação de crédito para clientes do setor financeiro: Fortrade, Wecome e Lobo Kapital.\n• Participação na migração do core principal da empresa para versões mais atualizadas da stack e arquitetura frontend (projeto em andamento durante minha permanência).\n• Colaboração direta com a designer em melhorias de UX/UI para a nova versão do core, implementando melhorias de experiência do usuário em vários módulos.\n• Correção de erros e atendimento de incidentes no core da plataforma.\n• Integração e consumo de serviços da AWS (S3, CloudFront, Lambda, Amplify) a partir das aplicações frontend.\n• Trabalho em equipe remota, com revisões de código e evolução contínua do produto.",
         },
         {
           role: "Desenvolvedor Frontend Freelancer",
@@ -351,6 +365,7 @@ Ao longo da minha trajetória, trabalhei com tecnologias como HTML, CSS, JavaScr
       emailLabel: "E-mail",
       phoneLabel: "Telefone",
       locationLabel: "Localização",
+      locationValue: "Guarulhos, São Paulo, Brasil (UTC-3)",
     },
     footer: {
       rights: "Todos os direitos reservados.",

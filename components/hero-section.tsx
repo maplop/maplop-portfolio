@@ -20,9 +20,9 @@ export function HeroSection() {
   }
 
   const cvUrls: Record<typeof language, string> = {
-    es: "https://drive.google.com/uc?export=download&id=1QG5S2hNAU96LqQyXpHOHD7bmf5SBXGGk",
-    en: "https://drive.google.com/uc?export=download&id=1j5-Hp2YHkUW3g01rCioEQYyUZAA18mB6",
-    pt: "https://drive.google.com/uc?export=download&id=1j5-Hp2YHkUW3g01rCioEQYyUZAA18mB6",
+    es: "https://drive.google.com/uc?export=download&id=1OOVxEOQauJ3G9LklfrazG0Bm4nzzuSaE",
+    en: "https://drive.google.com/uc?export=download&id=1ON6JUcCXjL4oDQS4rbFYj-Y6CY16RWTd",
+    pt: "https://drive.google.com/uc?export=download&id=1-LunxvjVW0VYvakKV4OGy9jQsCUQ4YeA",
   }
 
   return (
@@ -42,17 +42,23 @@ export function HeroSection() {
                 Manuel Prieto
               </span>
             </h1>
-            <h2 className="text-2xl sm:text-3xl font-semibold text-orange-500 text-foreground mb-6">
+            <h2 className="text-2xl sm:text-3xl font-semibold text-orange-500 mb-6">
               {dict.hero.title}
             </h2>
             <p className="text-lg text-muted-foreground mb-8 max-w-xl">
-              {dict.hero.description}
+              {dict.hero.description.before}
+              <span className="text-orange-500 font-semibold">
+                {dict.hero.description.highlight}
+              </span>
+              {dict.hero.description.after}
             </p>
 
             {/* Action Buttons */}
             <div className="flex  gap-4 mb-8">
               <a
                 href={cvUrls[language]}
+                target="_blank"
+                rel="noopener noreferrer"
                 download
               >
                 <Button variant="outline" size="lg" className="gap-2">
@@ -61,7 +67,7 @@ export function HeroSection() {
                 </Button>
               </a>
               <a
-                href={`https://wa.me/5354564407?text=${encodeURIComponent(whatsappMessages[language])}`}
+                href={`https://wa.me/559598418862?text=${encodeURIComponent(whatsappMessages[language])}`}
                 target="_blank"
                 rel="noopener noreferrer"
               >
