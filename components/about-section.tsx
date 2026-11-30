@@ -15,20 +15,20 @@ export function AboutSection() {
   const values = [
     {
       icon: <Sparkles className="w-8 h-8" />,
-      title: language === "es" ? "Atención al Detalle" : "Attention to Detail",
-      description: language === "es" ? "Cuido los detalles para mejorar la experiencia del usuario" : "I pay attention to details to enhance the user experience",
+      title: dict.about.values.detail.title,
+      description: dict.about.values.detail.description,
       color: "text-blue-500",
     },
     {
       icon: <Heart className="w-8 h-8" />,
-      title: language === "es" ? "Pasión por Aprender" : "Passion for Learning",
-      description: language === "es" ? "Siempre explorando nuevas tecnologías" : "Always exploring new technologies",
+      title: dict.about.values.learning.title,
+      description: dict.about.values.learning.description,
       color: "text-red-500",
     },
     {
       icon: <Target className="w-8 h-8" />,
-      title: language === "es" ? "Orientado a Resultados" : "Results Oriented",
-      description: language === "es" ? "Enfocado en soluciones efectivas" : "Focused on effective solutions",
+      title: dict.about.values.results.title,
+      description: dict.about.values.results.description,
       color: "text-green-500",
     },
   ]
@@ -60,16 +60,10 @@ export function AboutSection() {
             >
               <div className="prose prose-lg max-w-none text-muted-foreground">
                 <p className="mb-4">
-                  {language === "es"
-                    ? "Comencé mi carrera en el área de sistemas, donde adquirí experiencia en redes, seguridad informática e infraestructura tecnológica, lo que me permitió desarrollar una base sólida en entornos críticos y en la resolución de problemas técnicos."
-                    : "I began my career in the systems field, gaining experience in networking, cybersecurity, and technological infrastructure, which allowed me to build a solid foundation in managing critical environments and solving technical challenges."
-                  }
+                  {dict.about.bioP1}
                 </p>
                 <p className="mb-4">
-                  {language === "es"
-                    ? "Con el tiempo descubrí mi pasión por el desarrollo web, especialmente en el frontend. En este campo he trabajado con tecnologías como HTML, CSS, JavaScript, TypeScript y frameworks modernos como React, Next.js y Astro. Mi enfoque está en crear interfaces claras, funcionales y centradas en la experiencia del usuario, mientras busco nuevas oportunidades para seguir creciendo y aportar soluciones innovadoras y de calidad."
-                    : "Over time, I discovered my passion for web development, particularly in frontend. I have worked with technologies like HTML, CSS, JavaScript, TypeScript, and modern frameworks such as React, Next.js, and Astro. My focus is on building clear, functional, and user-centered interfaces while seeking new opportunities to continue growing and contributing innovative, high-quality solutions."
-                  }
+                  {dict.about.bioP2}
                 </p>
               </div>
             </motion.div>
@@ -82,7 +76,7 @@ export function AboutSection() {
               viewport={{ once: true }}
             >
               <h3 className="text-2xl font-semibold mb-6 text-left">
-                {language === "es" ? "Formación Académica" : "Academic Background"}
+                {dict.about.academicTitle}
               </h3>
               <div className="space-y-4">
                 <motion.div
@@ -98,12 +92,10 @@ export function AboutSection() {
                           <GraduationCap className="w-5 h-5 text-orange-500" />
                           <div>
                             <h4 className="font-semibold text-sm sm:text-base">
-                              {language === "es" ? "Ingeniería Informática" : "Computer Engineering"}
+                              {dict.about.degree}
                             </h4>
                             <p className="text-muted-foreground text-sm">
-                              {language === "es"
-                                ? 'Universidad Central "Marta Abreu" de Las Villas'
-                                : 'Central University "Marta Abreu" of Las Villas'}
+                              {dict.about.institution}
                             </p>
                           </div>
                         </div>
@@ -124,7 +116,7 @@ export function AboutSection() {
             viewport={{ once: true }}
           >
             <h3 className="text-2xl font-semibold mb-6 text-left lg:text-left">
-              {language === "es" ? "Mis Valores como Desarrollador" : "My Values as Developer"}
+              {dict.about.valuesTitle}
             </h3>
             <div className="space-y-6">
               {values.map((value, index) => (

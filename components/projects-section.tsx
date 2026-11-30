@@ -40,15 +40,15 @@ export function ProjectsSection() {
 
     switch (category) {
       case "real":
-        label = language === "es" ? "Trabajo Real" : "Real Work"
+        label = dict.projects.categories.real
         className = "bg-blue-500/10 text-blue-700 dark:text-blue-400 border-blue-500/20"
         break
       case "practice":
-        label = language === "es" ? "Práctica" : "Practice"
+        label = dict.projects.categories.practice
         className = "bg-red-500/10 text-red-700 dark:text-red-400 border-red-500/20"
         break
       case "exam":
-        label = language === "es" ? "Prueba Técnica" : "Technical Test"
+        label = dict.projects.categories.exam
         className = "bg-green-500/10 text-green-700 dark:text-green-400 border-green-500/20"
         break
       default:
